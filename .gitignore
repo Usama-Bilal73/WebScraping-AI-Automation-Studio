@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.local
+*.env
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output & logs
+output/*.csv
+output/*.xlsx
+output/*.json
+output/logs/*.log
+output/monitor_history.json
+
+# Generated screenshots
+assets/screenshots/*.png
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
